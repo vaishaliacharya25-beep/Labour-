@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ServiceHub | Book Service</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="booking">
+    <header>
+      <nav class="nav">
+        <a class="brand" href="index.html">Service<span>Hub</span></a>
+        <div class="nav-links">
+          <a href="index.html" data-page="home">Home</a>
+          <a href="bookings.html" data-page="booking">Book Service</a>
+          <a href="tracking.html" data-page="tracking">Track Work</a>
+          <a href="payments.html" data-page="payments">Payments</a>
+          <a href="contact.html" data-page="contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Book a Service</h2>
+        <p>Create a new booking for labour, plumber, electrician, or contractor work.</p>
+        <form id="booking-form">
+          <div class="form-grid">
+            <label>Customer Name
+              <input name="customerName" required placeholder="Enter full name" />
+            </label>
+            <label>Phone
+              <input name="phone" required placeholder="+1-555-0100" />
+            </label>
+          </div>
+
+          <label>Address
+            <input name="address" required placeholder="Street, city" />
+          </label>
+
+          <div class="form-grid">
+            <label>Service Type
+              <select id="service" name="service" required>
+                <option>Labour</option>
+                <option>Plumber</option>
+                <option>Electrician</option>
+                <option>Contractor</option>
+              </select>
+            </label>
+            <label>Assign Worker
+              <select id="workerId" name="workerId" required></select>
+            </label>
+          </div>
+
+          <div class="form-grid">
+            <label>Booking Date
+              <input id="date" name="date" type="date" required />
+            </label>
+            <label>Estimated Cost ($)
+              <input name="estimatedCost" type="number" min="0" step="0.01" required />
+            </label>
+          </div>
+
+          <label>Notes
+            <textarea name="notes" placeholder="Describe issue/work details"></textarea>
+          </label>
+
+          <button type="submit">Create Booking</button>
+          <p class="msg" id="booking-msg"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>ServiceHub - Dynamic service booking and tracking platform</footer>
+    <script src="app.js"></script>
+  </body>
+</html>

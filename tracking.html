@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ServiceHub | Track Work</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="tracking">
+    <header>
+      <nav class="nav">
+        <a class="brand" href="index.html">Service<span>Hub</span></a>
+        <div class="nav-links">
+          <a href="index.html" data-page="home">Home</a>
+          <a href="bookings.html" data-page="booking">Book Service</a>
+          <a href="tracking.html" data-page="tracking">Track Work</a>
+          <a href="payments.html" data-page="payments">Payments</a>
+          <a href="contact.html" data-page="contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Work Tracking Dashboard</h2>
+        <p>Update progress and status for every booking.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Booking ID</th>
+                <th>Customer</th>
+                <th>Service</th>
+                <th>Worker</th>
+                <th>Status</th>
+                <th>Progress</th>
+                <th>Estimated</th>
+                <th>Paid</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="tracking-rows"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer>ServiceHub - Dynamic service booking and tracking platform</footer>
+    <script src="app.js"></script>
+  </body>
+</html>

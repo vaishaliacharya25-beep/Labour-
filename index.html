@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ServiceHub | Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <header>
+      <nav class="nav">
+        <a class="brand" href="index.html">Service<span>Hub</span></a>
+        <div class="nav-links">
+          <a href="index.html" data-page="home">Home</a>
+          <a href="bookings.html" data-page="booking">Book Service</a>
+          <a href="tracking.html" data-page="tracking">Track Work</a>
+          <a href="payments.html" data-page="payments">Payments</a>
+          <a href="contact.html" data-page="contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div>
+          <h1>Book verified professionals and manage every job from one place.</h1>
+          <p>
+            Create bookings for labour, plumber, electrician, and contractor services, then track progress and payments live.
+          </p>
+        </div>
+        <div class="metrics">
+          <article class="metric">
+            <strong id="metric-total">0</strong>
+            <span>Total Bookings</span>
+          </article>
+          <article class="metric">
+            <strong id="metric-active">0</strong>
+            <span>Active Jobs</span>
+          </article>
+          <article class="metric">
+            <strong id="metric-completed">0</strong>
+            <span>Completed Jobs</span>
+          </article>
+          <article class="metric">
+            <strong id="metric-revenue">$0.00</strong>
+            <span>Total Payments</span>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Available Professionals</h2>
+        <div class="grid" id="workers-list"></div>
+      </section>
+    </main>
+
+    <footer>ServiceHub - Dynamic service booking and tracking platform</footer>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ServiceHub | Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="contact">
+    <header>
+      <nav class="nav">
+        <a class="brand" href="index.html">Service<span>Hub</span></a>
+        <div class="nav-links">
+          <a href="index.html" data-page="home" data-i18n="nav_home">Home</a>
+          <a href="bookings.html" data-page="booking" data-i18n="nav_booking">Book Service</a>
+          <a href="tracking.html" data-page="tracking" data-i18n="nav_tracking">Track Work</a>
+          <a href="payments.html" data-page="payments" data-i18n="nav_payments">Payments</a>
+          <a href="contact.html" data-page="contact" data-i18n="nav_contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container contact-page">
+      <section class="contact-hero card">
+        <div>
+          <span class="service-tag" data-i18n="contact_tag">24/7 Support Desk</span>
+          <h1 data-i18n="contact_title">Talk to our service team in your language</h1>
+          <p data-i18n="contact_subtitle">Book help, ask questions, and get updates about labour, plumber, electrician, and contractor jobs.</p>
+        </div>
+        <div class="lang-box">
+          <label for="language-select"><span data-i18n="language_label">Language</span></label>
+          <select id="language-select" aria-label="Language selector">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+            <option value="es">Spanish</option>
+            <option value="fr">French</option>
+          </select>
+          <p class="msg" id="live-response-time" data-i18n="avg_response">Avg response: 30 minutes</p>
+        </div>
+      </section>
+
+      <section class="contact-layout">
+        <article class="card contact-form-card">
+          <h2 data-i18n="form_title">Contact Us</h2>
+          <p data-i18n="form_subtitle">Send your request and our team will contact you quickly.</p>
+          <form id="contact-form">
+            <div class="form-grid">
+              <label><span data-i18n="label_name">Name</span>
+                <input name="name" required placeholder="Your full name" data-i18n-placeholder="ph_name" />
+              </label>
+              <label><span data-i18n="label_email">Email</span>
+                <input type="email" name="email" required placeholder="name@email.com" data-i18n-placeholder="ph_email" />
+              </label>
+            </div>
+
+            <div class="form-grid">
+              <label><span data-i18n="label_phone">Phone</span>
+                <input name="phone" required placeholder="+1-555-0100" data-i18n-placeholder="ph_phone" />
+              </label>
+              <label><span data-i18n="label_subject">Subject</span>
+                <input name="subject" required placeholder="Service query" data-i18n-placeholder="ph_subject" />
+              </label>
+            </div>
+
+            <div class="form-grid">
+              <label><span data-i18n="label_priority">Priority</span>
+                <select name="priority" id="priority" required>
+                  <option value="low" data-i18n="priority_low">Low</option>
+                  <option value="medium" data-i18n="priority_medium">Medium</option>
+                  <option value="high" data-i18n="priority_high">High</option>
+                </select>
+              </label>
+              <label><span data-i18n="label_service">Service Type</span>
+                <select name="serviceType" required>
+                  <option>Labour</option>
+                  <option>Plumber</option>
+                  <option>Electrician</option>
+                  <option>Contractor</option>
+                </select>
+              </label>
+            </div>
+
+            <label><span data-i18n="label_message">Message</span>
+              <textarea id="message" name="message" required maxlength="320" placeholder="Type your message" data-i18n-placeholder="ph_message"></textarea>
+            </label>
+            <div class="inline-info">
+              <span id="message-count">0 / 320</span>
+              <span id="response-preview" data-i18n="response_preview">Expected response: 30 minutes</span>
+            </div>
+
+            <button type="submit" data-i18n="btn_send">Send Message</button>
+            <p class="msg" id="contact-msg"></p>
+          </form>
+        </article>
+
+        <aside class="contact-side">
+          <article class="card support-card">
+            <h3 data-i18n="quick_help">Quick Help</h3>
+            <p><strong data-i18n="phone_support">Phone Support:</strong> +1-555-0199</p>
+            <p><strong data-i18n="email_support">Email:</strong> support@servicehub.com</p>
+            <p><strong data-i18n="hours_support">Working Hours:</strong> 24/7</p>
+          </article>
+
+          <article class="card faq-card">
+            <h3 data-i18n="faq_title">Common Questions</h3>
+            <details>
+              <summary data-i18n="faq_q1">How fast can I get a worker?</summary>
+              <p data-i18n="faq_a1">Most bookings are assigned within 30 to 90 minutes based on your location.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq_q2">Can I track work progress?</summary>
+              <p data-i18n="faq_a2">Yes, use the Track Work page to monitor status, progress, and completion.</p>
+            </details>
+            <details>
+              <summary data-i18n="faq_q3">Do you provide payment history?</summary>
+              <p data-i18n="faq_a3">Yes, every transaction is available in the Payments page for transparency.</p>
+            </details>
+          </article>
+        </aside>
+      </section>
+
+      <section style="margin-top: 16px;">
+        <h2 data-i18n="recent_requests">Recent Requests</h2>
+        <div id="contact-history" class="grid"></div>
+      </section>
+    </main>
+
+    <footer data-i18n="footer_text">ServiceHub - Dynamic service booking and tracking platform</footer>
+    <script src="app.js"></script>
+  </body>
+</html>
